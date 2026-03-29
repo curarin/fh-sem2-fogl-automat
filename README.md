@@ -1,0 +1,1 @@
+![AUTOMAT](src/main/resources/dea_angabe.png)
